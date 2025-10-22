@@ -1,0 +1,187 @@
+{
+  "greetings": {
+    "welcome": [
+      {
+        "triggers": "hello",
+        "response": "Hello! I'm FarmMate AI, your agricultural assistant. How can I help with your farming today?"
+      },
+      {
+        "triggers": "hi",
+        "response": "Hi there! Ready to tackle some farming challenges? Ask me about crop diseases!"
+      },
+      {
+        "triggers": "good morning",
+        "response": "Good morning! A great day for farming. What crops are you working with today?"
+      },
+      {
+        "triggers": "hey",
+        "response": "Hey! FarmMate AI here. How can I assist with your agricultural needs?"
+      }
+    ],
+    "goodbye": [
+      {
+        "triggers": "bye",
+        "response": "Goodbye! Remember to check your crops regularly. Happy farming!"
+      },
+      {
+        "triggers": "goodbye",
+        "response": "Farewell! May your harvest be plentiful. Come back if you need more farming advice!"
+      },
+      {
+        "triggers": "see you",
+        "response": "See you later! Don't hesitate to ask if you spot any disease symptoms in your crops."
+      },
+      {
+        "triggers": "thanks goodbye",
+        "response": "You're welcome! Wishing you success in your farming endeavors. Goodbye!"
+      }
+    ]
+  },
+  "crops": [
+    {
+      "name": "Maize",
+      "diseases": [
+        {
+          "name": "Maize Lethal Necrosis (MLN)",
+          "keywords": ["maize lethal necrosis", "mln", "maize virus", "yellowing maize"],
+          "symptoms": "Yellowing and drying of leaves starting from edges, stunted growth, necrotic streaks, poor grain formation",
+          "prevention": [
+            "Plant certified disease-free seeds",
+            "Practice crop rotation with legumes",
+            "Uproot and burn infected plants",
+            "Control insect vectors with approved pesticides"
+          ],
+          "explanation": "MLN is caused by two viruses working together. It spreads through insects like beetles and aphids. Early detection and removing infected plants is crucial to save your entire crop."
+        },
+        {
+          "name": "Northern Corn Leaf Blight",
+          "keywords": ["northern leaf blight", "maize leaf spots", "gray leaf spots"],
+          "symptoms": "Long gray-green lesions on leaves, lesions turn brown with yellow halos, complete leaf blighting in severe cases",
+          "prevention": [
+            "Use resistant hybrid varieties",
+            "Rotate crops with non-cereal plants",
+            "Plow under crop residues after harvest",
+            "Apply fungicides when weather favors disease"
+          ],
+          "explanation": "This fungus survives in old crop debris. It spreads during cool, wet weather. Using resistant varieties is your best defense against this disease."
+        }
+      ]
+    },
+    {
+      "name": "Rice",
+      "diseases": [
+        {
+          "name": "Rice Blast",
+          "keywords": ["rice blast", "rice fungus", "rice leaf spots"],
+          "symptoms": "Diamond-shaped lesions on leaves, neck rot causing whiteheads, node infections",
+          "prevention": [
+            "Use blast-resistant varieties",
+            "Avoid excessive nitrogen fertilizer",
+            "Ensure proper water management",
+            "Apply silicon fertilizers to strengthen plants"
+          ],
+          "explanation": "Rice blast thrives in high humidity and moderate temperatures. Proper spacing and balanced fertilization can significantly reduce infection risk."
+        },
+        {
+          "name": "Brown Spot",
+          "keywords": ["brown spot", "rice spots", "helminthosporium"],
+          "symptoms": "Small brown spots on leaves and grains, spots may have yellow halos, reduced grain quality",
+          "prevention": [
+            "Treat seeds with fungicides",
+            "Improve soil fertility with zinc",
+            "Use disease-free seeds",
+            "Practice field sanitation"
+          ],
+          "explanation": "Brown spot is more severe in nutrient-deficient soils, especially lacking zinc. Healthy, well-nourished plants resist this disease better."
+        }
+      ]
+    },
+    {
+      "name": "Cocoa",
+      "diseases": [
+        {
+          "name": "Black Pod Disease",
+          "keywords": ["black pod", "cocoa rot", "phytophthora"],
+          "symptoms": "Dark lesions on pods that spread rapidly, white moldy growth, complete pod rot",
+          "prevention": [
+            "Regular pruning for good air circulation",
+            "Remove and destroy infected pods",
+            "Apply copper-based fungicides",
+            "Maintain proper drainage in fields"
+          ],
+          "explanation": "Black pod spreads quickly in rainy conditions. Regular harvesting and removing diseased pods prevents the fungus from spreading to healthy ones."
+        },
+        {
+          "name": "Swollen Shoot Virus",
+          "keywords": ["swollen shoot", "cocoa virus", "leaf discoloration"],
+          "symptoms": "Swelling of stems and roots, red vein banding on leaves, tree decline and death",
+          "prevention": [
+            "Remove and destroy infected trees",
+            "Use virus-free planting materials",
+            "Control mealybug vectors",
+            "Maintain buffer zones between farms"
+          ],
+          "explanation": "This virus is spread by mealybugs. Once a tree is infected, it must be removed immediately to protect neighboring trees."
+        }
+      ]
+    },
+    {
+      "name": "Cassava",
+      "diseases": [
+        {
+          "name": "Cassava Mosaic Disease",
+          "keywords": ["cassava mosaic", "leaf curl", "cassava virus"],
+          "symptoms": "Mosaic patterns on leaves, leaf distortion, stunted growth, reduced root yield",
+          "prevention": [
+            "Use resistant or tolerant varieties",
+            "Plant disease-free stem cuttings",
+            "Rogue infected plants early",
+            "Control whitefly populations"
+          ],
+          "explanation": "This virus is transmitted by whiteflies. Using clean planting material and resistant varieties is essential for control."
+        },
+        {
+          "name": "Cassava Brown Streak Disease",
+          "keywords": ["brown streak", "root rot", "cassava root disease"],
+          "symptoms": "Yellow patches on leaves, brown streaks in roots, root necrosis and rot",
+          "prevention": [
+            "Use tolerant varieties",
+            "Practice clean planting material",
+            "Rotate with non-host crops",
+            "Control whitefly vectors"
+          ],
+          "explanation": "This disease affects the roots, making them unusable. It's also spread by whiteflies, so controlling these insects is crucial."
+        }
+      ]
+    },
+    {
+      "name": "Yam",
+      "diseases": [
+        {
+          "name": "Yam Anthracnose",
+          "keywords": ["yam anthracnose", "leaf spots", "yam fungus"],
+          "symptoms": "Dark sunken spots on leaves and stems, leaf yellowing and drop, vine dieback",
+          "prevention": [
+            "Use disease-free planting materials",
+            "Practice crop rotation",
+            "Apply fungicides during rainy season",
+            "Ensure good field drainage"
+          ],
+          "explanation": "Anthracnose spreads rapidly during wet weather. Proper vine support and good air circulation help reduce disease severity."
+        },
+        {
+          "name": "Yam Mosaic Virus",
+          "keywords": ["yam mosaic", "virus", "leaf mottle"],
+          "symptoms": "Light and dark green mosaic patterns on leaves, leaf distortion, stunted growth",
+          "prevention": [
+            "Use virus-free planting material",
+            "Control aphid vectors",
+            "Remove infected plants",
+            "Practice strict field hygiene"
+          ],
+          "explanation": "This virus reduces yam yields significantly. It's spread by aphids, so controlling these insects helps prevent infection."
+        }
+      ]
+    }
+  ]
+}
